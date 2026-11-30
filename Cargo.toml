@@ -22,8 +22,11 @@ path = "./libcryptsetup-rs-sys"
 either = "1.6.1"
 libc = "0.2.155"
 bitflags = "2.3.1"
-per-thread-mutex = "0.1.4"
 serde_json = "1.0.0"
+
+[dependencies.per-thread-mutex]
+version = "0.1.4"
+optional = true
 
 [dependencies.uuid]
 version = "1.0.0"
@@ -40,7 +43,7 @@ nix = {version="0.31.1", features=["user"]}
 rand = "0.10.1"
 
 [features]
-mutex = []
+mutex = ["dep:per-thread-mutex"]
 static = ["libcryptsetup-rs-sys/static"]
 
 [lints.rust]
