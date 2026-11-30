@@ -54,4 +54,4 @@ nonstandard_style = { level = "deny", priority = 4 }
 all = { level = "deny" }
 cargo = { level = "deny", priority = 1 }
 multiple_crate_versions = { level = "allow", priority = 2 }
-ptr-as-ptr = { level = "deny", priority = 3 }
+ptr_as_ptr = { level = "deny", priority = 3 }
